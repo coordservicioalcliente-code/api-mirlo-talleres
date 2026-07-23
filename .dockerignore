@@ -1,0 +1,7 @@
+.gcloudignore
+.gitignore
+node_modules/
+.git/
+.env
+*.txt
+gas/
